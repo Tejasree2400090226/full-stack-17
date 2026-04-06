@@ -1,0 +1,74 @@
+.teacher-page {
+  padding: 30px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+.submission-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.submission-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status.Submitted {
+  background: #fde68a;
+}
+
+.status.Reviewed {
+  background: #86efac;
+}
+
+.github {
+  display: block;
+  margin: 10px 0;
+  color: #2563eb;
+}
+
+.review-box {
+  display: flex;
+  gap: 10px;
+}
+
+.review-box input,
+.review-box textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.review-box textarea {
+  flex: 1;
+}
+
+.review-box button {
+  background: #2b3f8f;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.empty-state {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+}
